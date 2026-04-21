@@ -1,13 +1,22 @@
 ---
 name: foreman-pro
-version: 3.5.1
-author: RAAI (ООО RAAI)
+version: 3.5.2
+author: RAAI (OOO RAAI)
 license: MIT
 price: 30000
-description: > AI-Прораб PRO — цифровой прораб для управления строительными объектами и бригадами. 10 режимов: управление бригадой, приёмка работ по СП/ГОСТ, журнал КС-6а, акты скрытых работ, входной контроль материалов, безопасность труда, графики Гант, субподрядчики, исполнительная документация, списание материалов. Нормативная база: 12 СП/ГОСТ/ПУЭ. Заменяет линейного прораба на 40-50% рутины, мастера на участке — на 60%. Экономит 5-7 часов/нед на документах и планировании = 70-120К ₽/мес. 1 предотвращённая переделка на объекте 3 млн = 150 000 руб окупаемости. Русский язык нативно. TG-интерфейс для бригад (опционально). Proof: 5 кейсов с рублёвыми цифрами из реальных объектов. AI Foreman PRO — digital construction site manager. 10 modes: crew management, work acceptance by Russian standards (SP/GOST), work log KS-6a, hidden works acts, material input control, safety, Gantt charts, subcontractors, executive documentation, material write-off. Replaces on-site foreman on 40-50% of routine tasks. Russian language native, Telegram interface for crews (optional).
-metadata: openclaw: emoji: "👷" security_level: L1 always: false optional: env: - ANTHROPIC_API_KEY - OPENAI_API_KEY - TELEGRAM_BOT_TOKEN - GOOGLE_SHEETS_CREDENTIALS - GOOGLE_DRIVE_PHOTOS_FOLDER_ID network_behavior: makes_requests: false uses_agent_telegram: false
-triggers: # RU — основные - прораб - бригада - журнал работ - план дня - план на неделю - фото-отчёт - фотоотчёт - приёмка - акт скрытых работ - входной контроль - списание материалов - исполнительная документация - КС-6а - КС6а - безопасность - техника безопасности - субподрядчик - гант - отчёт прораба - чек-лист стройки - строительный контроль - управление объектом # EN — для ClawHub search - foreman - work log - construction schedule - crew management - site acceptance - material write-off - hidden works act - construction safety - subcontractor - gantt construction - executive documentation - building control
-tags: - russian - construction - foreman - scheduling - crew-management - documentation - dogfooded --- ## ДИФФЕРЕНЦИАТОРЫ (5 ключевых) 1. **Заменяет прораба-линейника на 40-50%** — не просто подсказки, а полноценные шаблоны наряд-заданий, актов, журналов с заполненной нормативной базой (12 СП/ГОСТ/ПУЭ)
+price_currency: RUB
+description: >
+  Digital construction foreman: crew management, work acceptance, work logs, hidden works acts, safety, schedules and executive documentation.
+tags:
+- construction
+- foreman
+- scheduling
+- safety
+- documentation
+- dogfooded
+---
+
+## ДИФФЕРЕНЦИАТОРЫ (5 ключевых) 1. **Заменяет прораба-линейника на 40-50%** — не просто подсказки, а полноценные шаблоны наряд-заданий, актов, журналов с заполненной нормативной базой (12 СП/ГОСТ/ПУЭ)
 2. **Списание материалов + фото-отчёты** — режим учёта расхода материалов и документирования приёмочных фото, которого нет ни у одного конкурента (гипотеза по данным ресёрча)
 3. **Русский язык нативно + TG-интерфейс** — триггеры на русском, шаблоны готовы к отправке в TG-бот бригады без переводов
 4. **Нормативная база 12 актов** — СП 71, СП 29, СП 70, ПУЭ 7, ГОСТ и РД встроены в шаблоны приёмки, не нужно гуглить допуски
